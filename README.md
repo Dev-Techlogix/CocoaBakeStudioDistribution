@@ -1,6 +1,6 @@
 # Cocoa Bake Studio
 
-Download the Cocoa Bake Studio desktop application for your operating system.
+Download the Cocoa Bake Studio application for your device.
 
 ## Download installers
 
@@ -8,10 +8,11 @@ Download the Cocoa Bake Studio desktop application for your operating system.
 | :--- | :--- | :--- |
 | Windows (64-bit) | 1.0.1 · Build 467 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-Windows-v1.0.1-build467-UNSIGNED.exe)** |
 | macOS (Apple silicon & Intel) | 1.0.1 · Build 467 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-v1.0.1-build467-macos.dmg)** |
+| Android (7+, ARM64/ARMv7/x86_64) | 1.0.1 · Version code 2467 | **[Download Android APK (.apk)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-v1.0.1-Android-universal.apk)** |
 
 [View release notes and previous releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases)
 
-> **Testing release:** The Windows installer is unsigned; the macOS application is ad-hoc signed and not notarized. These downloads are intended for controlled testing, not general production distribution. Windows SmartScreen and macOS Gatekeeper may warn or block installation.
+> **Testing release:** The Windows installer is unsigned; the macOS application is ad-hoc signed and not notarized. The Android APK uses the existing debug signing certificate. These downloads are intended for controlled testing, not general production distribution. Windows SmartScreen and macOS Gatekeeper may warn or block installation.
 
 ## Updating an existing installation
 
