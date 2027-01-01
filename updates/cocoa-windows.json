@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "1.0.5",
-  "build": 472,
-  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.5/Cocoa-Bake-Studio-Windows-v1.0.5-build472-UNSIGNED.exe",
-  "sha256": "de749357081dc8127dc0ce229b1b1d8bdb8719fb10c65ecc0192536a5b3c5e49",
-  "releaseNotes": "Testing release. Improved update handoff and verified installed version. CI verified local-installer version upgrade, automatic restart and data preservation. Windows unsigned; OS trust confirmation for Internet downloads requires physical testing."
+  "version": "1.0.6",
+  "build": 473,
+  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-Windows-v1.0.6-build473-UNSIGNED.exe",
+  "sha256": "d4a87261ace4e38f8f97ab1a61b445b16e4b89ff2cbf0e83407971146250b0e3",
+  "releaseNotes": "Testing release. Version increment for verifying update from 1.0.5. CI verified local-installer version upgrade, automatic restart and data preservation. Windows unsigned; OS trust confirmation for Internet downloads requires physical testing."
 }

@@ -6,9 +6,9 @@ Download the Cocoa Bake Studio application for your device.
 
 | Operating system | Version | Install / Update |
 | :--- | :--- | :--- |
-| Windows (64-bit) | 1.0.5 · Build 472 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.5/Cocoa-Bake-Studio-Windows-v1.0.5-build472-UNSIGNED.exe)** |
-| macOS (Apple silicon & Intel) | 1.0.5 · Build 472 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.5/Cocoa-Bake-Studio-v1.0.5-build472-macos.dmg)** |
-| Android (7+, ARM64/ARMv7/x86_64) | 1.0.5 · Version code 2472 | **[Download Android APK (.apk)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.5/Cocoa-Bake-Studio-v1.0.5-Android-universal.apk)** |
+| Windows (64-bit) | 1.0.6 · Build 473 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-Windows-v1.0.6-build473-UNSIGNED.exe)** |
+| macOS (Apple silicon & Intel) | 1.0.6 · Build 473 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-v1.0.6-build473-macos.dmg)** |
+| Android (7+, ARM64/ARMv7/x86_64) | 1.0.6 · Version code 2473 | **[Download Android APK (.apk)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-v1.0.6-Android-universal.apk)** |
 
 [View release notes and previous releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases)
 
