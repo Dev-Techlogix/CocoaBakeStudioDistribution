@@ -1,8 +1,8 @@
 {
   "platform": "macos",
-  "version": "1.0.2",
-  "build": 469,
-  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.2/Cocoa-Bake-Studio-v1.0.2-build469-macos.dmg",
-  "sha256": "d4d452ebb312feb3c472c18c16184bc8a750ac7a3942dacfe5b2931eb59f768a",
+  "version": "1.0.3",
+  "build": 470,
+  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.3/Cocoa-Bake-Studio-v1.0.3-build470-macos.dmg",
+  "sha256": "f901a29ad63ad1769ca817a6c771c60d882ba218633bbc20b0efd3b1c900253b",
   "releaseNotes": "Testing release. Installed version display and improved Login update action. Verified streamed DMG; Finder installation required. Ad-hoc signed, not notarized."
 }
