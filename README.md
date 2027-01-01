@@ -1,9 +1,24 @@
-# Cocoa Bake Studio Distribution
+# Cocoa Bake Studio
 
-This public repository distributes Cocoa Bake Studio installation packages and update manifests. Application source code is not hosted here.
+Download the Cocoa Bake Studio desktop application for your operating system.
 
-## Testing releases
+## Download installers
 
-macOS testing artifacts may be ad-hoc signed and not notarized. They are intended for controlled testing, not general production distribution. Windows packages will be listed only after a compatible installer is built and verified.
+| Operating system | Version | Install / Update |
+| :--- | :--- | :--- |
+| Windows (64-bit) | 1.0.0 · Build 460 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.0/Cocoa-Bake-Studio-Windows-v1.0.0-build460-UNSIGNED.exe)** |
+| macOS (Apple silicon & Intel) | 1.0.0 · Build 460 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.0/Cocoa-Bake-Studio-v1.0.0-build460-macos.dmg)** |
 
-Download artifacts from the Releases section and review the release notes before installing.
+[View release notes and previous releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases)
+
+> **Testing release:** The Windows installer is unsigned; the macOS application is ad-hoc signed and not notarized. These downloads are intended for controlled testing, not general production distribution. Windows SmartScreen and macOS Gatekeeper may warn or block installation.
+
+## Updating an existing installation
+
+Open **Login → Check for updates** or **Settings → App Update** in Cocoa Bake Studio to check for an available version. The download links above also provide the published installers for manual installation or updating. Back up important local data before installing an update.
+
+## Distribution information
+
+- Installation files and release history are available in [GitHub Releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases).
+- The [updates folder](updates/) contains version and checksum manifests used by the in-app updater.
+- Application source code is not hosted in this public repository.
