@@ -1,0 +1,8 @@
+{
+  "platform": "macos",
+  "version": "1.0.0",
+  "build": 460,
+  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.0/Cocoa-Bake-Studio-v1.0.0-build460-macos.dmg",
+  "sha256": "645d83a2c2b2bb32ed9f9b4363502e64e7b04cfafc705875aed23c734e7acd2a",
+  "releaseNotes": "Testing release. Includes Cashbook payment method breakdown and manual update checks. This Mac installer is ad-hoc signed and not notarized; Gatekeeper may block installation. Intended for controlled testing only."
+}
