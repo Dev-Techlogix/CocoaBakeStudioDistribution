@@ -6,8 +6,8 @@ Download the Cocoa Bake Studio desktop application for your operating system.
 
 | Operating system | Version | Install / Update |
 | :--- | :--- | :--- |
-| Windows (64-bit) | 1.0.0 · Build 460 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.0/Cocoa-Bake-Studio-Windows-v1.0.0-build460-UNSIGNED.exe)** |
-| macOS (Apple silicon & Intel) | 1.0.0 · Build 460 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.0/Cocoa-Bake-Studio-v1.0.0-build460-macos.dmg)** |
+| Windows (64-bit) | 1.0.1 · Build 467 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-Windows-v1.0.1-build467-UNSIGNED.exe)** |
+| macOS (Apple silicon & Intel) | 1.0.1 · Build 467 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-v1.0.1-build467-macos.dmg)** |
 
 [View release notes and previous releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases)
 
