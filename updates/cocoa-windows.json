@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "1.0.1",
-  "build": 467,
-  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.1/Cocoa-Bake-Studio-Windows-v1.0.1-build467-UNSIGNED.exe",
-  "sha256": "4fd58d532e06bfaae27e29b7e83a5a5ec53c074645a55c8d6200f00ab6b90975",
-  "releaseNotes": "Testing release. Subscription enforcement, expiry warnings, order and payment improvements. Windows x64 CI verified install, offline startup, isolated storage, same-version reinstall and uninstall. Unsigned; SmartScreen may warn. Physical Windows testing remains."
+  "version": "1.0.2",
+  "build": 469,
+  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.2/Cocoa-Bake-Studio-Windows-v1.0.2-build469-UNSIGNED.exe",
+  "sha256": "1fc32f58326b82ac70a2294152fca15e9be7da36eb9f4f900d8f653f7b5a1923",
+  "releaseNotes": "Testing release. Installed version display and improved Login update action. Streamed download and restart path. CI verified locked-file guard and explicit clean uninstall. Installer unsigned; physical Windows self-update not tested."
 }
