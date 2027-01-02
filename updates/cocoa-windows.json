@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "build": 478,
-  "installerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.1.0/Cocoa-Bake-Studio-Windows-v1.1.0-build478-UNSIGNED.exe",
+  "version": "1.1.1",
+  "repositoryInstallerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.1.1/Cocoa-Bake-Studio-Windows-v1.1.1-build481-UNSIGNED.exe",
+  "build": 481,
+  "releaseNotes": "Windows 1.1.1 build 481.",
+  "sha256": "7744d777710ddb69e2d1b6000056e3a5729b60db17b0139bfdf8c01c7d21a481",
   "platform": "windows",
-  "releaseNotes": "Windows 1.1.0 build 478.",
-  "repositoryInstallerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.1.0/Cocoa-Bake-Studio-Windows-v1.1.0-build478-UNSIGNED.exe",
-  "sha256": "2fa8f19ea6ecf378a8ef899a827f2303d4185135594b987429af087d764ae3d5"
+  "installerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.1.1/Cocoa-Bake-Studio-Windows-v1.1.1-build481-UNSIGNED.exe"
 }
