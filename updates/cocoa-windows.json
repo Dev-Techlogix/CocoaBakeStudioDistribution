@@ -1,9 +1,9 @@
 {
   "platform": "windows",
-  "version": "1.0.8",
-  "build": 475,
-  "installerUrl": "https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.8/Cocoa-Bake-Studio-Windows-v1.0.8-build475-UNSIGNED.exe",
-  "sha256": "766a97ffd2784a52f420b01550f52249c5f5a7039747d1c864e8145798df383b",
-  "releaseNotes": "Windows 1.0.8 build 475 testing release for verifying the 1.0.7 folder-based updater. Explicit Update Now, streamed progress, checksum verification and installer relaunch. Unsigned Windows installer; ordinary OS trust prompts remain.",
-  "repositoryInstallerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.0.8/Cocoa-Bake-Studio-Windows-v1.0.8-build475-UNSIGNED.exe"
+  "version": "1.0.9",
+  "build": 476,
+  "installerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.0.9/Cocoa-Bake-Studio-Windows-v1.0.9-build476-UNSIGNED.exe",
+  "sha256": "d7499ad1e2f856eb6bc6c7b8dbe58da16b2be081d7bd5dcc3dcbd42549c338cf",
+  "releaseNotes": "Windows 1.0.9 build 476: update without an extra confirmation dialog, clearer download progress, and direct installer launch after checksum verification.",
+  "repositoryInstallerUrl": "https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.0.9/Cocoa-Bake-Studio-Windows-v1.0.9-build476-UNSIGNED.exe"
 }
