@@ -6,7 +6,7 @@ Download the Cocoa Bake Studio application for your device.
 
 | Operating system | Version | Install / Update |
 | :--- | :--- | :--- |
-| Windows (64-bit) | 1.0.6 · Build 473 | **[Download Windows installer (.exe)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-Windows-v1.0.6-build473-UNSIGNED.exe)** |
+| Windows (64-bit) | 1.0.7 · Build 474 | **[Download Windows installer (.exe)](https://raw.githubusercontent.com/Dev-Techlogix/CocoaBakeStudioDistribution/main/installers/Cocoa%20Bake%20Studio/windows/1.0.7/Cocoa-Bake-Studio-Windows-v1.0.7-build474-UNSIGNED.exe)** |
 | macOS (Apple silicon & Intel) | 1.0.6 · Build 473 | **[Download macOS installer (.dmg)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-v1.0.6-build473-macos.dmg)** |
 | Android (7+, ARM64/ARMv7/x86_64) | 1.0.6 · Version code 2473 | **[Download Android APK (.apk)](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases/download/v1.0.6/Cocoa-Bake-Studio-v1.0.6-Android-universal.apk)** |
 
@@ -20,6 +20,6 @@ Open **Login → Check for updates** or **Settings → App Update** in Cocoa Bak
 
 ## Distribution information
 
-- Installation files and release history are available in [GitHub Releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases).
+- Versioned Windows installers are in [installers/Cocoa Bake Studio/windows](installers/Cocoa%20Bake%20Studio/windows/). Older clients use an identical compatibility asset in [GitHub Releases](https://github.com/Dev-Techlogix/CocoaBakeStudioDistribution/releases).
 - The [updates folder](updates/) contains version and checksum manifests used by the in-app updater.
 - Application source code is not hosted in this public repository.
